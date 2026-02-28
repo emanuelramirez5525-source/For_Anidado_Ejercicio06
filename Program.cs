@@ -1,2 +1,2 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿//Mostrar una matriz 3x3 con números consecutivos del 1 al 9.
+
